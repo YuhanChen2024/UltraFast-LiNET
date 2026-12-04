@@ -1,6 +1,6 @@
 <div align="center">
 
-# UltraFast-LiNET: Light-weight Multi-Scale Shift Convolutional Network for Real-Time Low-Light Image Enhancement
+# 🔥🔥🔥 UltraFast-LiNET: Light-weight Multi-Scale Shift Convolutional Network for Real-Time Low-Light Image Enhancement
 
 Yuhan Chen · Yicui Shi · Guofa Li<sup>†</sup> · Guangrui Bai · Wenxuan Yu · Ying Fang · Wenbo Chu · Keqiang Li
 
